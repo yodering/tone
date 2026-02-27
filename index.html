@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tone Tutorial</title>
+    <style>
+      body { font-family: system-ui; padding: 24px; }
+      #keys button { margin-right: 8px; padding: 10px 14px; }
+    </style>
+  </head>
+
+  <body>
+    <button id="startBtn">Start Audio</button>
+
+    <div id="keys" style="margin-top: 12px;">
+      <button data-note="C4">C</button>
+      <button data-note="D4">D</button>
+      <button data-note="E4">E</button>
+      <button data-note="G4">G</button>
+    </div>
+
+    <script src="https://unpkg.com/tone"></script>
+    <script src="https://unpkg.com/audiokeys"></script>
+
+    <script src="main.js"></script>
+  </body>
+</html>
